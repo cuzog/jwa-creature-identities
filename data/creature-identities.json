@@ -2,8 +2,8 @@
   "schemaVersion": "jwa-creature-identities.v1",
   "gameVersion": "3.24.38",
   "packageSha256": "d9412192ce6313cc9a55a7e80e26fa18f60928cf250d09535ad28a965dde233f",
-  "paleoUpdatedAt": "2026-11-17",
-  "generatedAt": "2026-11-18T18:10:10.540848+00:00",
+  "paleoUpdatedAt": "2026-11-26",
+  "generatedAt": "2026-11-27T19:03:06.920347+00:00",
   "extractionVersion": 2,
   "identities": {
     "009fa61d4c8eac7459fab99f85c4a21b": {
@@ -213,6 +213,10 @@
     "161977074658cd74b97d6791c3865cf4": {
       "displayName": "Dakotanops",
       "rarity": "Legendary"
+    },
+    "1677051a054b703429bdcf62f37a228b": {
+      "displayName": "Dolores Toy",
+      "rarity": "Omega"
     },
     "16caa9eaa9ceab64494f1f9fdd7096c8": {
       "displayName": "Clever Girl",
@@ -705,6 +709,10 @@
     "5b30330445d776b4388ce090f48bfbbd": {
       "displayName": "Rajadotholus",
       "rarity": "Unique"
+    },
+    "5b3c643519e061e42b171a8010fbced6": {
+      "displayName": "Nothrocheirus",
+      "rarity": "Rare"
     },
     "5c9b0f7ddf07b9a42bdafb574012249d": {
       "displayName": "Centrolophus Lux",
@@ -1633,6 +1641,10 @@
     "d154aea023766364f90979dd961e75f5": {
       "displayName": "Microraptor",
       "rarity": "Epic"
+    },
+    "d1acaac7338f98b44a1e8b33e993428c": {
+      "displayName": "Nothronychus",
+      "rarity": "Common"
     },
     "d1f0d687b433300449a7f859dfa26d50": {
       "displayName": "Stegosaurus",
