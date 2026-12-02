@@ -1,22 +1,15 @@
-# Game data report: 3.24.38
+# Game data report: 3.24.41
 
 This report describes packaged data. It does not change app calculations.
 
-Changed creature records: 9.
-Package IDs added: 8; removed: 0.
+Changed creature records: 2.
+Package IDs added: 0; removed: 0.
 Changed rarity tables: 0.
 
 ## Creature changes
 
-- Stomatosuchus Mattel: stats, moves, resistances, abilityLoadout
-- Dakotanops: moves, resistances, abilityLoadout
-- Tsintamoloch: moves, resistances, abilityLoadout
-- Rajadotholus: moves, resistances, abilityLoadout
-- Cryolophosaurus Mattel: stats, moves, resistances, abilityLoadout
-- Imperatosuchus: stats, resistances
-- Paralidactylus: abilityLoadout
-- Koolabourgiana: moves, abilityLoadout
-- Ovinnonyx: stats, moves, resistances, abilityLoadout
+- Imperatosuchus: enhancements
+- Ovinnonyx: resistances
 
 ## Progression checks against Paleo
 

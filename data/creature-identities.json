@@ -1,9 +1,9 @@
 {
   "schemaVersion": "jwa-creature-identities.v1",
-  "gameVersion": "3.24.38",
-  "packageSha256": "d9412192ce6313cc9a55a7e80e26fa18f60928cf250d09535ad28a965dde233f",
+  "gameVersion": "3.24.41",
+  "packageSha256": "48cde8a164c5653b329e06ecdc032de263ade1a38c3cd7def88c46e8af1885c4",
   "paleoUpdatedAt": "2026-11-26",
-  "generatedAt": "2026-11-27T19:03:06.920347+00:00",
+  "generatedAt": "2026-12-02T07:01:42.850295+00:00",
   "extractionVersion": 2,
   "identities": {
     "009fa61d4c8eac7459fab99f85c4a21b": {

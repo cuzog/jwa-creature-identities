@@ -1,7 +1,7 @@
 {
   "source": "https://d.apkpure.net/b/XAPK/com.ludia.jw2?version=latest",
-  "version": "3.24.38",
-  "sha256": "d9412192ce6313cc9a55a7e80e26fa18f60928cf250d09535ad28a965dde233f",
+  "version": "3.24.41",
+  "sha256": "48cde8a164c5653b329e06ecdc032de263ade1a38c3cd7def88c46e8af1885c4",
   "extractionVersion": 2,
   "creatures": [
     {
@@ -27149,12 +27149,12 @@
           "dnaCost": 300,
           "requirements": [
             {
-              "material": "catalyst_major",
-              "amount": 1540
+              "material": "catalyst",
+              "amount": 1020
             },
             {
               "material": "catalyst_major",
-              "amount": 1020
+              "amount": 1540
             },
             {
               "material": "coins",
@@ -38415,7 +38415,7 @@
         "rr": 50.0,
         "rd": 50.0,
         "rdot": 100.0,
-        "rv": 23.0,
+        "rv": 25.0,
         "rdec": 100.0,
         "rcrit": 100.0,
         "rarm": 0.0,
@@ -62516,8 +62516,8 @@
     }
   },
   "extractionMetrics": {
-    "wallSeconds": 2.2604,
-    "cpuSeconds": 2.2601,
+    "wallSeconds": 1.7244,
+    "cpuSeconds": 1.6319,
     "definitionReads": 1923
   }
 }
