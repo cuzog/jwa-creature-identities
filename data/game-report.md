@@ -13,10 +13,10 @@ Changed rarity tables: 0.
 
 ## Progression checks against Paleo
 
-Fields compared: 229. Differences needing review: 0.
+Fields compared: 228. Differences needing review: 1.
 
 Differences can reflect package age, server-side changes, or source interpretation. They are not applied automatically.
 
-No differences found in the compared fields.
+- Arctovasilas: enhancementCosts
 
 See `game-changes.json` and `progression-checks.json` for values and record IDs.

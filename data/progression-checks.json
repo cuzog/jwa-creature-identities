@@ -1,8 +1,278 @@
 {
   "schemaVersion": "jwa-progression-checks.v1",
   "gameVersion": "3.24.41",
-  "checkedFields": 229,
-  "mismatches": [],
-  "paleoUpdatedAt": "2026-11-26",
+  "checkedFields": 228,
+  "mismatches": [
+    {
+      "id": "896141c7f6a665344b8c71f86d536570",
+      "displayName": "Arctovasilas",
+      "field": "enhancementCosts",
+      "package": [
+        {
+          "level": 1,
+          "dnaCost": 100,
+          "requirements": [
+            {
+              "material": "catalyst_minor",
+              "amount": 360
+            },
+            {
+              "material": "coins",
+              "amount": 150000
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "dnaCost": 150,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 430
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1300
+            },
+            {
+              "material": "coins",
+              "amount": 200000
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "dnaCost": 200,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1620
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1080
+            },
+            {
+              "material": "coins",
+              "amount": 250000
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "dnaCost": 250,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1940
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 650
+            },
+            {
+              "material": "coins",
+              "amount": 300000
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "dnaCost": 300,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1020
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 1540
+            },
+            {
+              "material": "coins",
+              "amount": 400000
+            }
+          ]
+        }
+      ],
+      "paleo": [
+        {
+          "level": 1,
+          "dnaCost": 100,
+          "requirements": [
+            {
+              "material": "catalyst_minor",
+              "amount": 360
+            },
+            {
+              "material": "coins",
+              "amount": 150000
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "dnaCost": 150,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 430
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1300
+            },
+            {
+              "material": "coins",
+              "amount": 200000
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "dnaCost": 200,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1620
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1080
+            },
+            {
+              "material": "coins",
+              "amount": 250000
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "dnaCost": 250,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1940
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 650
+            },
+            {
+              "material": "coins",
+              "amount": 300000
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "dnaCost": 300,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1020
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 1540
+            },
+            {
+              "material": "coins",
+              "amount": 400000
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "dnaCost": 350,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1680
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 730
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 920
+            },
+            {
+              "material": "coins",
+              "amount": 400000
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "dnaCost": 400,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 1680
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 730
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 920
+            },
+            {
+              "material": "coins",
+              "amount": 450000
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "dnaCost": 450,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 2010
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 880
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1100
+            },
+            {
+              "material": "coins",
+              "amount": 500000
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "dnaCost": 500,
+          "requirements": [
+            {
+              "material": "catalyst",
+              "amount": 2010
+            },
+            {
+              "material": "catalyst_major",
+              "amount": 880
+            },
+            {
+              "material": "catalyst_minor",
+              "amount": 1100
+            },
+            {
+              "material": "coins",
+              "amount": 550000
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "paleoUpdatedAt": "2026-12-06",
   "packageSha256": "48cde8a164c5653b329e06ecdc032de263ade1a38c3cd7def88c46e8af1885c4"
 }
