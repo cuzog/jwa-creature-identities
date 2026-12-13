@@ -13,7 +13,7 @@ Changed rarity tables: 0.
 
 ## Progression checks against Paleo
 
-Fields compared: 228. Differences needing review: 1.
+Fields compared: 229. Differences needing review: 1.
 
 Differences can reflect package age, server-side changes, or source interpretation. They are not applied automatically.
 
